@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumifee</title>
+
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/LandingRestaurante/assets/css/style.css">
+    <link rel="shortcut icon" href="/LandingRestaurante/assets/img/ico.png" type="image/x-icon">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg navbar-dark minav">
+    <div class="container">
+        <a class="navbar-brand" href="#">Lumifee</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#menu">Menú</a></li>
+                <li class="nav-item"><a class="nav-link" href="reserva.html" target="_blank">Reservar</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+    <div class="overlay">
+        <h1>¡Bienvenido a Luminar Coffee!</h1>
+        <p id="heroTexto">Café y postres deliciosos en un ambiente acogedor</p>
+        <button class="btn btn-warning" onclick="cambiarTexto()">
+            Ver Promoción
+        </button>
+    </div>
+</section>
+
+
+<!-- ================= MENÚ CARDS ================= -->
+<section id="menu" class="container py-5">
+    <h2 class="text-center mb-4">Nuestro Menú</h2>
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <div class="card">
+                <img src="/LandingRestaurante/assets/img/latte.jpg" loading="lazy" class="card-img-top">
+                <div class="card-body">
+                    <h5>Latte</h5>
+                    <p>$2.500</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card">
+                <img src="/LandingRestaurante/assets/img/helado.jpg" loading="lazy" class="card-img-top">
+                <div class="card-body">
+                    <h5>Helado</h5>
+                    <p>$5.600</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card">
+                <img src="/LandingRestaurante/assets/img/menta.jpg" loading="lazy" class="card-img-top">
+                <div class="card-body">
+                    <h5>Galleta flan</h5>
+                    <p>$4.550</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card">
+                <img src="/LandingRestaurante/assets/img/chocolate.jpg" loading="lazy" class="card-img-top">
+                <div class="card-body">
+                    <h5>Chocolate caliente</h5>
+                    <p>$3.200</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card">
+                <img src="/LandingRestaurante/assets/img/tarta.jpg" loading="lazy" class="card-img-top">
+                <div class="card-body">
+                    <h5>Tarta de manzana</h5>
+                    <p>$6.800</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card">
+                <img src="/LandingRestaurante/assets/img/pastelito.jpg" loading="lazy" class="card-img-top">
+                <div class="card-body">
+                    <h5>Pastelito de crema</h5>
+                    <p>$5.200</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="text-center">
+    <p>¡Síguenos en nuestras redes sociales!</p>
+    <div class="socials">
+            
+            <a href="https://x.com/Idetsu_" target="_blank"><img src="/Idetsu-Freelance/assets/ico/twitter.png"id="twitter-1" alt="Twitter"></a>
+
+            <a href="https://discord.gg/fp8DHcwe" target="_blank"><img src="/Idetsu-Freelance/assets/ico/discord.png" alt="Discord" id="discord-1"></a>
+
+            <a href="https://www.instagram.com/idetsu13" target="_blank"><img src="/Idetsu-Freelance/assets/ico/instagram.png" alt="Instagram" id="instagram-1"></a>
+
+            <a href="https://ko-fi.com/idetsu" target="_blank"><img src="/Idetsu-Freelance/assets/ico/ko-fi.png" alt="Ko-fi" id="kofi-1"></a>
+
+            <a href="mailto:idetsucorp1@gmail.com" target="_blank"><img src="/Idetsu-Freelance/assets/ico/email.png" alt="Email" id="email-1"></a>
+        </div>
+        <p>© 2026 Idetsu13.&nbsp;All rights reserved.</p>
+</footer>
+
+
+<!-- ================= JAVASCRIPT ================= -->
+<script>
+
+function cambiarTexto() {
+    document.getElementById("heroTexto").textContent = 
+    "🔥 20% de descuento hoy 🔥";
+
+    alert("Promoción activada");
+}
+
+function enviarReserva(event) {
+    event.preventDefault();
+
+    let nombre = document.getElementById("nombre").value;
+    let personas = document.getElementById("personas").value;
+    let fecha = document.getElementById("fecha").value;
+
+    alert("Reserva registrada para " + nombre);
+
+    console.log(nombre, personas, fecha);
+}
+
+</script>
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

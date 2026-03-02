@@ -1,0 +1,205 @@
+/* ===== RESET SUAVE ===== */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    
+}
+
+@font-face {
+    font-family: "phil";
+    src: url("/LandingRestaurante/assets/fonts/Philosopher-Regular.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: roundex;
+    src: url("/LandingRestaurante/assets/fonts/Roundex.otf") format("truetype");
+}
+
+/* ===== NAVBAR ===== */
+.navbar-brand {
+    letter-spacing: 1px;
+    font-weight: light;
+    font-size: 1.5rem;
+    color: #ffffff;
+    font-family: "roundex";
+}
+
+.minav {
+    background-color: #2e2e2e;
+    font-weight: 500;
+}
+
+
+/* ===== HERO ===== */
+.hero {
+    position: relative;
+    background: url("/LandingRestaurante/assets/img/lumifee.jpg") center/cover no-repeat;
+    height: 80vh;
+    color: white;
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    font-family:"phil";
+}
+
+.overlay {
+    background: rgba(0,0,0,0.6);
+    padding: 40px;
+    width: 100%;
+}
+
+#titulo-rsv {
+    font-family: sans-serif;
+    font-size: 2.5rem;
+    color: #ffffff;
+    margin-bottom: 30px;
+    text-shadow: #111111e2 3.7px 4.4px 4px;
+}
+
+/* Fondo reserva */
+.bg-reserva {
+    position: relative;
+    min-height: 100vh;
+    background: url("/LandingRestaurante/assets/img/reserva.jpg") center/cover no-repeat fixed;
+}
+
+/* Capa de desenfoque reserva */
+.bg-reserva::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    backdrop-filter: blur(1.3px);
+    background: rgba(0, 0, 0, 0.04); /* oscurece un poco para mejor contraste */
+    z-index: -1;
+}
+
+/* ===== CARDS MENU ===== */
+.card {
+    border: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+
+/* ===== TITULOS SECCIONES ===== */
+section h2 {
+    font-weight: bold;
+}
+
+
+/* ===== FORMULARIO ===== */
+form {
+    background: white;
+}
+
+form input {
+    border-radius: 8px;
+}
+
+form button {
+    font-weight: bold;
+}
+
+
+/* ===== FOOTER ===== */
+footer a {
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #ffc107;
+}
+
+footer {
+    background: #111;
+    color: white;
+    padding: 30px 0;
+}
+
+.socials {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+#twitter-1 {
+    width: 27px;
+    height: auto;
+    transform: translate(1px);
+}
+
+#discord-1 {
+    width: 35px;
+    height: auto;
+    transform: translate(1px);
+}
+
+#instagram-1 {
+    width: 33px;
+    height: auto;
+    transform: translate(1px);
+}
+
+#kofi-1 {
+    width: 40px;
+    height: auto;
+    transform: translate(1px);
+}
+
+#email-1 {
+    width: 37px;
+    height: auto;
+    transform: translate(1px);
+}
+
+.socials img {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    transition: 0.2s ease;
+}
+    
+.socials a {
+    width: 50px;
+    height: 50px;
+
+    background: #7075877D;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.socials {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+    justify-content: center;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+}

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservar Mesa</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/LandingRestaurante/assets/css/style.css">
+    <link rel="shortcut icon" href="/LandingRestaurante/assets/img/ico.png" type="image/x-icon">
+</head>
+
+<body class="bg-reserva">
+    <!-- ================= FORMULARIO ================= -->
+<section id="reserva" class="container py-5">
+    
+    <h2 class="text-center mb-4" id="titulo-rsv">Reservar Mesa</h2>
+
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+
+            <form onsubmit="enviarReserva(event)" class="p-4 border rounded shadow">
+
+                <div class="mb-3">
+                    <label class="form-label">Nombre</label>
+                    <input type="text" id="nombre" class="form-control" required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Personas</label>
+                    <input type="number" id="personas" class="form-control" required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Fecha</label>
+                    <input type="date" id="fecha" class="form-control" required>
+                </div>
+
+                <button class="btn btn-success w-100">
+                    Reservar
+                </button>
+
+            </form>
+
+        </div>
+    </div>
+</section>
+
+<script>
+function enviarReserva(event) {
+    event.preventDefault();
+
+    let nombre = document.getElementById("nombre").value.trim();
+    let personas = document.getElementById("personas").value;
+    let fecha = document.getElementById("fecha").value;
+
+    /* VALIDACIÓN */
+    if (nombre === "" || personas === "" || fecha === "" || personas <= 0) {
+        alert("❌ Error: completa correctamente todos los campos.");
+        return;
+    }
+
+    /* SI TODO ESTÁ BIEN */
+    alert("✅ Reserva realizada correctamente para " + nombre);
+
+    console.log(nombre, personas, fecha);
+}
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
